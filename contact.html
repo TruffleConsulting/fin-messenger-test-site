@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>TEST MOCK - Contact</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="mockbar">TEST MOCK for Fin Messenger testing. Not the real trufflecorp.com. Local use only.</div>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="index.html">truffle<span>.</span> <small style="font-size:11px;color:var(--muted);font-weight:600">TEST</small></a>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="claude-for-salesforce.html">Claudeforce</a>
+    <a href="case-studies.html">Case Studies</a>
+    <a class="on" href="contact.html">Contact us</a>
+    <a class="btn" href="contact.html">Log In</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <h1>Bring us a problem.</h1>
+  <p>Thirty minutes, on us. Describe the problem, see what is already proven, and leave with a clear view of the options.</p>
+</div></section>
+<section class="alt"><div class="wrap">
+  <form class="contact" id="f" autocomplete="off">
+    <div><label for="n">Name</label><input id="n" placeholder="Test name"></div>
+    <div><label for="e">Work email</label><input id="e" type="email" placeholder="test@example.com"></div>
+    <div><label for="c">Company name</label><input id="c" placeholder="Test company"></div>
+    <div><label for="w">What is this about</label><select id="w"><option>Agentforce</option><option>Data 360</option><option>Claudeforce</option><option>Service Cloud</option><option>Other</option></select></div>
+    <div><label for="p">The problem</label><textarea id="p" placeholder="Describe the problem"></textarea></div>
+    <button class="btn" type="submit">Send it over</button>
+    <div class="notice" id="ok">Test form only. Nothing was sent or stored. Use the Fin Messenger to test conversations.</div>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="fbot" style="border:0;margin:0;padding:0"><span>Test mock. Do not enter real personal data.</span><span>Privacy Policy &middot; Cookie Policy &middot; Terms of Service</span></div></div></footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();document.getElementById('ok').style.display='block';});
+</script>
+<script src="fin-messenger.js"></script>
+</body>
+</html>
